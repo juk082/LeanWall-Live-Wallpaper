@@ -4,15 +4,22 @@
 
 # LeanWall - Live Wallpaper
 
-A child’s smile, a sunset from your travels, a puppy asleep in the sun. Turn a video on your PC into a live wallpaper for Windows.
+A child’s smile, a sunset from a trip, a puppy asleep in the sun. Turn a favorite video into a live wallpaper on Windows or Mac.
 
-**Free  ·  No ads  ·  Windows 10 / 11 (x64)  ·  5 languages**
+**Free  ·  No ads  ·  Windows 10 / 11 (x64)  ·  macOS 13+ (Apple Silicon)  ·  5 languages**
 
 [Try four sample videos](#sample-scenes)
 
-**LeanWall for Windows** will be available in this repository’s Releases.
+**[Downloads · GitHub Releases](https://github.com/juk082/LeanWall-Live-Wallpaper/releases)**
 
-## Set your first wallpaper
+- **Windows 10 / 11 (x64)** · Installer (.exe) or ZIP archive (.zip) · The Windows installer and app are unsigned.
+- **Mac preview (.dmg)** · macOS 13 or later on Apple silicon. The app in the DMG is ad-hoc signed and has not been notarized by Apple. macOS may block it.
+
+## Mac preview
+
+From the menu bar, open LeanWall and click **Choose Video…**. Check the still preview, then click **Apply Wallpaper**. The video loops silently on the main display. Choosing a different video leaves the current wallpaper playing until you apply it.
+
+## On Windows
 
 1. **Choose a video.** Drop an MP4 in the dashed area on the left or click Choose video.
 2. **Preview and apply.** Click Preview, then Apply wallpaper.
@@ -38,7 +45,7 @@ Each silent H.264 MP4 is a 12-second loop at 1920 × 1080, 30 fps.
 
 Save an MP4 where you want to keep it, then open it in LeanWall. All four loops use AI-generated imagery. The child and puppy stay still as bubbles, petals and light drift around them. On the GitHub file page, use the download icon to save the MP4.
 
-## Make it work for your setup
+## Windows settings
 
 **Two monitors, one view**
 
@@ -60,7 +67,7 @@ After applying your first wallpaper, enable **Play when I sign in to Windows** t
 
 Use the menu in the top right to switch between English, Korean, Japanese, Simplified Chinese and Traditional Chinese. LeanWall remembers your choice.
 
-## Frequently asked questions
+## Windows FAQ
 
 **Why is the video still playing after I close the window?**
 
@@ -78,7 +85,7 @@ LeanWall plays the original file on your PC. No account or upload is required. I
 
 Try an MP4 encoded with H.264. LeanWall uses Windows Media Foundation. Format support and resource use depend on your codecs and hardware.
 
-## Requirements and license
+## Windows requirements and license
 
 Requires an x64 PC running Windows 10 version 2004 or later, or Windows 11, with Windows media features available.
 
