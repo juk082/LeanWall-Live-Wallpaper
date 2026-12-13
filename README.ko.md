@@ -89,4 +89,4 @@ H.264로 인코딩한 MP4를 권장합니다. LeanWall은 Windows Media Foundati
 
 Windows 10 버전 2004 이상 또는 Windows 11이 설치된 x64 PC와 Windows 미디어 기능이 필요합니다.
 
-소스 코드에는 MIT 라이선스가 적용됩니다. 로고, 아이콘, 기본 그림, 설치 그래픽과 MSIX 로고에는 [별도 사용 조건](ARTWORK.md)이 적용됩니다.
+LeanWall 자체 코드는 [LeanWall No-Sale License 1.0](LICENSE)에 따라 자유롭게 수정하고 무료로 재배포할 수 있습니다. 재배포할 때는 저작권 표시와 라이선스를 유지하세요. 원본과 수정본을 유료로 판매하거나 유료 상품에 묶어 제공할 수 없습니다. 외부 구성요소에는 각각의 라이선스가 적용됩니다. 로고, 아이콘, 기본 그림, 설치 그래픽과 MSIX 로고에는 [별도 사용 조건](ARTWORK.md)이 적용됩니다.

@@ -89,4 +89,4 @@ Try an MP4 encoded with H.264. LeanWall uses Windows Media Foundation. Format su
 
 Requires an x64 PC running Windows 10 version 2004 or later, or Windows 11, with Windows media features available.
 
-The source code is licensed under MIT. The logo, icons, placeholder art, installer graphics and MSIX logos have [separate terms](ARTWORK.md).
+Under the [LeanWall No-Sale License 1.0](LICENSE), you may modify LeanWall’s own code and redistribute it free of charge with the copyright notice and license intact. You may not sell the original or a modified version, including as part of a paid bundle. Third-party components retain their own licenses. The logo, icons, placeholder art, installer graphics and MSIX logos have [separate terms](ARTWORK.md).
