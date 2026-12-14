@@ -10,9 +10,11 @@
 
 [동영상 샘플 4편 보기](#sample-scenes)
 
+**[Windows에서 무료 설치 · Microsoft Store](https://apps.microsoft.com/detail/9NQ94RZ2GFVD)**
+
 **[다운로드 · GitHub Releases](https://github.com/juk082/LeanWall-Live-Wallpaper/releases)**
 
-- **Windows 10 / 11 (x64)** · 설치 파일(.exe) 또는 압축 파일(.zip) · Windows 설치 파일과 앱에는 디지털 서명이 없습니다.
+- **Windows 10 / 11 (x64)** · 설치 파일(.exe) 또는 압축 파일(.zip) · GitHub에서 받는 Windows 설치 파일과 앱에는 디지털 서명이 없습니다.
 - **Mac 미리보기 버전 (.dmg)** · Apple Silicon 탑재 Mac과 macOS 13 이상이 필요합니다. 이 DMG에는 임시 서명한 앱이 들어 있습니다. Apple 공증 전이라 macOS에서 실행을 차단할 수 있습니다.
 
 ## Mac 미리보기 버전

@@ -10,9 +10,11 @@ A child’s smile, a sunset from a trip, a puppy asleep in the sun. Turn a favor
 
 [Try four sample videos](#sample-scenes)
 
+**[Install for free on Windows · Microsoft Store](https://apps.microsoft.com/detail/9NQ94RZ2GFVD)**
+
 **[Downloads · GitHub Releases](https://github.com/juk082/LeanWall-Live-Wallpaper/releases)**
 
-- **Windows 10 / 11 (x64)** · Installer (.exe) or ZIP archive (.zip) · The Windows installer and app are unsigned.
+- **Windows 10 / 11 (x64)** · Installer (.exe) or ZIP archive (.zip) · The Windows installer and app from GitHub are unsigned.
 - **Mac preview (.dmg)** · macOS 13 or later on Apple silicon. The app in the DMG is ad-hoc signed and has not been notarized by Apple. macOS may block it.
 
 ## Mac preview

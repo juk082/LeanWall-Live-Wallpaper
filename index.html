@@ -19,6 +19,8 @@ figcaption{display:flex;align-items:center;justify-content:space-between;margin-
 @media(max-width:790px){.how{grid-template-columns:1fr;gap:25px}.how img{width:100%}.hero{border-radius:17px;padding:36px 6%}.hero p{max-width:77%}nav>a:not(.logo){display:none}.details{display:block}.details span{display:block;margin-top:7px}.gallery{margin-top:32px}.how{margin:34px 0;padding-top:28px}.tag{font-size:13px;gap:7px}.actions{font-size:15px;gap:18px}nav{min-height:65px}.logo{font-size:23px;gap:6px}.logo img{width:32px;height:32px}}
 @media(max-width:570px){.hero{background-position:64% center;padding:31px 5.2% 32px}.row{grid-template-columns:1fr}.hero h1{font-size:clamp(21px,6.6vw,34px)}.hero p{margin:16px 0 23px;font-size:16px;max-width:80%;text-wrap:balance}.primary{padding:11px 15px}.actions{gap:14px;font-size:14px}.tag{font-size:12px;margin-bottom:15px}.tag svg{width:14px}.lang{font-size:14px}footer,.info{font-size:14px}.start-link{gap:5px}.hero h1 span{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.downloads{gap:12px;margin-bottom:20px}.downloads .primary{display:grid;gap:2px;min-width:200px;text-align:left;line-height:1.35}.downloads strong{font-size:16px}.downloads span{font-size:13px;font-weight:500}
+@media(max-width:570px){.downloads .primary{width:100%;min-width:0}}
 </style>
 </head>
 <body id="top">
@@ -28,7 +30,11 @@ figcaption{display:flex;align-items:center;justify-content:space-between;margin-
 <div class="tag"><svg width="17" height="17" viewBox="0 0 18 18" fill="currentColor"><path d="M1 1h7.5v7.5H1zm8.5 0H17v7.5H9.5zM1 9.5h7.5V17H1zm8.5 0H17V17H9.5z"/></svg>Windows 10 / 11 · macOS 13+<i></i><span data-word="free"></span></div>
 <h1><span data-word="a"></span><span data-word="b"></span></h1>
 <p data-word="subtitle"></p>
-<div class="actions"><a class="primary" href="https://github.com/juk082/LeanWall-Live-Wallpaper/releases" data-word="downloads"></a><a class="link" href="#scenes"><svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor"><path d="M3 2q0-1 1-.5L14 7.2q1 .8 0 1.6L4 14.5q-1 .5-1-.5Z"/></svg><span data-word="watch"></span></a><a class="start-link" href="#guide"><span data-word="guide"></span> ↓</a></div>
+<div class="actions downloads">
+<a class="primary" href="https://apps.microsoft.com/detail/9NQ94RZ2GFVD"><strong>Microsoft Store</strong><span data-word="store"></span></a>
+<a class="primary" href="https://github.com/juk082/LeanWall-Live-Wallpaper/releases"><strong>GitHub Releases</strong><span data-word="downloads"></span></a>
+</div>
+<div class="actions"><a class="link" href="#scenes"><svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor"><path d="M3 2q0-1 1-.5L14 7.2q1 .8 0 1.6L4 14.5q-1 .5-1-.5Z"/></svg><span data-word="watch"></span></a><a class="start-link" href="#guide"><span data-word="guide"></span> ↓</a></div>
 </section>
 <section class="gallery" id="scenes"><div class="details"><h2 data-word="gallery"></h2><span data-word="formats"></span></div><div class="row"></div><p class="info" data-word="note"></p></section>
 <section class="how" id="guide"><div><h2 data-word="windows"></h2><p data-word="step"></p><h3 data-word="pause"></h3><p data-word="game"></p><h3 data-word="mac"></h3><p data-word="macHow"></p><p class="info" data-word="release"></p><a class="link" id="docs"><span data-word="docs"></span> ↗</a></div><img class="panel" alt="LeanWall" width="1680" height="1099" style="height:auto"></section>
@@ -52,7 +58,7 @@ const words={
       "Sunlit Nap"
     ],
     "note": "Choose an MP4 to save. All four scenes use AI-generated images. In the portraits, the child and the puppy stay still while light and objects move around them.",
-    "step": "Drop a video inside the dotted line or click Choose video. Check it in Preview, then click Apply wallpaper. Sound is off by default. The Windows installer and app are unsigned.",
+    "step": "Drop a video inside the dotted line or click Choose video. Check it in Preview, then click Apply wallpaper. Sound is off by default. The Windows installer and app from GitHub are unsigned.",
     "pause": "When a game goes full screen",
     "game": "LeanWall pauses the wallpaper on the display you’re using. Choose All displays to pause the other monitors too.",
     "release": "macOS 13 or later on Apple silicon. The app in the DMG is ad-hoc signed and has not been notarized by Apple. macOS may block it.",
@@ -63,7 +69,8 @@ const words={
     "screen": "-en",
     "file": "README.md",
     "name": "LeanWall - Live Wallpaper",
-    "downloads": "Downloads",
+    "store": "Install for free on Windows",
+    "downloads": "Download for Windows or Mac",
     "windows": "On Windows",
     "mac": "Mac preview",
     "macHow": "Use the menu bar on Mac. Preview your video, then click Apply Wallpaper. It loops silently on the main display."
@@ -84,7 +91,7 @@ const words={
       "햇살 아래 낮잠"
     ],
     "note": "원하는 영상의 MP4를 눌러 저장하세요. 네 편 모두 AI로 만든 이미지에 움직임을 더했습니다. 아이와 강아지는 가만히 있고 주변의 빛과 사물이 움직입니다.",
-    "step": "점선 안에 영상을 놓거나 ‘동영상 선택’을 누르세요. ‘미리보기’로 확인한 뒤 ‘배경화면 적용’을 누르면 됩니다. 소리는 기본으로 꺼져 있어요. Windows 설치 파일과 앱에는 디지털 서명이 없습니다.",
+    "step": "점선 안에 영상을 놓거나 ‘동영상 선택’을 누르세요. ‘미리보기’로 확인한 뒤 ‘배경화면 적용’을 누르면 됩니다. 소리는 기본으로 꺼져 있어요. GitHub에서 받는 Windows 설치 파일과 앱에는 디지털 서명이 없습니다.",
     "pause": "게임에 집중할 때는",
     "game": "전체 화면 앱을 열면 해당 모니터의 배경이 멈춥니다. 보조 모니터까지 멈추려면 ‘전체 화면 앱 사용 중’에서 ‘모든 화면’을 선택하세요.",
     "release": "Apple Silicon 탑재 Mac과 macOS 13 이상이 필요합니다. 이 DMG에는 임시 서명한 앱이 들어 있습니다. Apple 공증 전이라 macOS에서 실행을 차단할 수 있습니다.",
@@ -95,7 +102,8 @@ const words={
     "screen": "",
     "file": "README.ko.md",
     "name": "LeanWall - 라이브 배경화면",
-    "downloads": "다운로드",
+    "store": "Windows에서 무료 설치",
+    "downloads": "Windows·Mac 다운로드",
     "windows": "Windows에서 시작하기",
     "mac": "Mac 미리보기 버전",
     "macHow": "Mac에서는 메뉴 막대에서 LeanWall을 열고 동영상을 미리 본 뒤 ‘배경화면 적용’을 누르세요. 주 화면에서 소리 없이 반복 재생됩니다."
@@ -116,7 +124,7 @@ const words={
       "ひだまりのお昼寝"
     ],
     "note": "MP4 を選んで保存できます。4 作品とも AI で生成した画像に動きを加えました。子どもと子犬の姿は静止したまま、光や花びら、シャボン玉が動きます。",
-    "step": "点線の内側に動画をドロップするか「動画を選ぶ」をクリックします。「プレビュー」で確認し、「壁紙に設定」をクリックします。初期設定では音声はオフです。 Windows 版のインストーラーとアプリにはデジタル署名がありません。",
+    "step": "点線の内側に動画をドロップするか「動画を選ぶ」をクリックします。「プレビュー」で確認し、「壁紙に設定」をクリックします。初期設定では音声はオフです。 GitHub で配布する Windows 版のインストーラーとアプリにはデジタル署名がありません。",
     "pause": "ゲームに集中したいとき",
     "game": "全画面アプリの使用中は、その画面の壁紙が一時停止します。ほかの画面も止めるには「すべての画面」を選択します。",
     "release": "Apple シリコン搭載の Mac、macOS 13 以降が必要です。DMG 内のアプリはアドホック署名のみで、Apple の公証を受けていないため、macOS が起動をブロックすることがあります。",
@@ -127,7 +135,8 @@ const words={
     "screen": "-ja",
     "file": "README.ja.md",
     "name": "LeanWall - Live Wallpaper",
-    "downloads": "ダウンロード",
+    "store": "Windows 版を無料で入手",
+    "downloads": "Windows・Mac 版をダウンロード",
     "windows": "Windows での使い方",
     "mac": "Mac プレビュー版",
     "macHow": "Mac ではメニューバーから LeanWall を開き、動画を確認して「壁紙に設定」を押します。メインディスプレイで無音のまま繰り返し再生されます。"
@@ -148,7 +157,7 @@ const words={
       "暖阳下的小憩"
     ],
     "note": "点击 MP4 保存喜欢的视频。四段视频均基于 AI 生成的图像制作。孩子和小狗保持静止，周围的泡泡、花瓣和光影轻轻飘动。",
-    "step": "将视频拖到虚线框内，或点击“选择视频”。先点击“预览”查看效果，再点击“应用壁纸”。默认静音。 Windows 安装程序和应用均未进行数字签名。",
+    "step": "将视频拖到虚线框内，或点击“选择视频”。先点击“预览”查看效果，再点击“应用壁纸”。默认静音。 GitHub 上的 Windows 安装程序和应用均未进行数字签名。",
     "pause": "全屏玩游戏时",
     "game": "壁纸会在运行全屏应用的屏幕上暂停。要让其他屏幕也暂停，请选择“所有屏幕”。",
     "release": "需要搭载 Apple 芯片的 Mac 和 macOS 13 或更高版本。DMG 内的应用仅使用临时签名，尚未通过 Apple 公证，macOS 可能会阻止其运行。",
@@ -159,7 +168,8 @@ const words={
     "screen": "-cn",
     "file": "README.zh-CN.md",
     "name": "LeanWall - Live Wallpaper",
-    "downloads": "下载",
+    "store": "免费获取 Windows 版",
+    "downloads": "下载 Windows 或 Mac 版",
     "windows": "Windows 使用说明",
     "mac": "Mac 预览版",
     "macHow": "在 Mac 上，从菜单栏打开 LeanWall，预览视频后点击“设为壁纸”。视频会在主显示器上静音循环播放。"
@@ -180,7 +190,7 @@ const words={
       "暖陽下的午睡"
     ],
     "note": "按一下 MP4 即可儲存喜歡的影片。四部影片都以 AI 產生的圖像製作。孩子和小狗保持靜止，周圍的泡泡、花瓣與光影輕輕飄動。",
-    "step": "把影片拖曳到虛線框內，或按一下「選擇影片」。先「預覽」效果，再按「套用桌布」。預設為靜音。 Windows 安裝程式與應用程式均未經數位簽署。",
+    "step": "把影片拖曳到虛線框內，或按一下「選擇影片」。先「預覽」效果，再按「套用桌布」。預設為靜音。 GitHub 上的 Windows 安裝程式與應用程式均未經數位簽署。",
     "pause": "全螢幕玩遊戲時",
     "game": "桌布會在執行全螢幕應用程式的螢幕上暫停。若要讓其他螢幕一起暫停，請選擇「所有螢幕」。",
     "release": "需要配備 Apple 晶片的 Mac 和 macOS 13 或以上版本。DMG 內的 App 僅使用臨時簽章，尚未經過 Apple 公證，macOS 可能會阻止其執行。",
@@ -191,7 +201,8 @@ const words={
     "screen": "-tw",
     "file": "README.zh-TW.md",
     "name": "LeanWall - Live Wallpaper",
-    "downloads": "下載",
+    "store": "免費取得 Windows 版",
+    "downloads": "下載 Windows 或 Mac 版",
     "windows": "Windows 使用說明",
     "mac": "Mac 預覽版",
     "macHow": "在 Mac 上，從選單列開啟 LeanWall，預覽影片後按一下「設為桌布」。影片會在主顯示器上靜音循環播放。"

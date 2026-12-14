@@ -4,9 +4,11 @@
 
 把珍藏的瞬间变成每天都能看到的风景。在 Windows 或 Mac 上，用自己的视频制作动态壁纸。免费，无广告。
 
+**[免费获取 Windows 版 · Microsoft Store](https://apps.microsoft.com/detail/9NQ94RZ2GFVD)**
+
 **[下载 · GitHub Releases](https://github.com/juk082/LeanWall-Live-Wallpaper/releases)**
 
-- **Windows 10 / 11 (x64)** · 安装程序（.exe）或压缩包（.zip） · Windows 安装程序和应用均未进行数字签名。
+- **Windows 10 / 11 (x64)** · 安装程序（.exe）或压缩包（.zip） · GitHub 上的 Windows 安装程序和应用均未进行数字签名。
 - **Mac 预览版 (.dmg)** · 需要搭载 Apple 芯片的 Mac 和 macOS 13 或更高版本。DMG 内的应用仅使用临时签名，尚未通过 Apple 公证，macOS 可能会阻止其运行。
 
 ## Mac 预览版

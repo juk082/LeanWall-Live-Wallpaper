@@ -4,9 +4,11 @@
 
 把珍愛的片刻變成每天都能看見的風景。在 Windows 或 Mac 上，用自己的影片製作動態桌布。免費，沒有廣告。
 
+**[免費取得 Windows 版 · Microsoft Store](https://apps.microsoft.com/detail/9NQ94RZ2GFVD)**
+
 **[下載 · GitHub Releases](https://github.com/juk082/LeanWall-Live-Wallpaper/releases)**
 
-- **Windows 10 / 11 (x64)** · 安裝程式（.exe）或壓縮檔（.zip） · Windows 安裝程式與應用程式均未經數位簽署。
+- **Windows 10 / 11 (x64)** · 安裝程式（.exe）或壓縮檔（.zip） · GitHub 上的 Windows 安裝程式與應用程式均未經數位簽署。
 - **Mac 預覽版 (.dmg)** · 需要配備 Apple 晶片的 Mac 和 macOS 13 或以上版本。DMG 內的 App 僅使用臨時簽章，尚未經過 Apple 公證，macOS 可能會阻止其執行。
 
 ## Mac 預覽版

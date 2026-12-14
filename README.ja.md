@@ -4,9 +4,11 @@
 
 大切なひとときを、毎日見るデスクトップに。お気に入りの動画を Windows や Mac の動く壁紙にできます。無料、広告なし。
 
+**[Windows 版を無料で入手 · Microsoft Store](https://apps.microsoft.com/detail/9NQ94RZ2GFVD)**
+
 **[ダウンロード · GitHub Releases](https://github.com/juk082/LeanWall-Live-Wallpaper/releases)**
 
-- **Windows 10 / 11 (x64)** · インストーラー（.exe）または ZIP ファイル（.zip） · Windows 版のインストーラーとアプリにはデジタル署名がありません。
+- **Windows 10 / 11 (x64)** · インストーラー（.exe）または ZIP ファイル（.zip） · GitHub で配布する Windows 版のインストーラーとアプリにはデジタル署名がありません。
 - **Mac プレビュー版 (.dmg)** · Apple シリコン搭載の Mac、macOS 13 以降が必要です。DMG 内のアプリはアドホック署名のみで、Apple の公証を受けていないため、macOS が起動をブロックすることがあります。
 
 ## Mac プレビュー版
